@@ -48,6 +48,4 @@ Utilizando o **Power Query**, foi realizada a limpeza da base bruta:
 
 Desenvolvido por **Bruna Hergenraeder**.
 
-* **E-mail:** [Seu e-mail]
-
 ---
