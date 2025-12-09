@@ -6,8 +6,7 @@
 
 > **Uma solução de Business Intelligence para identificar padrões de cancelamento, inviabilidade técnica e perfil de clientes perdidos.**
 
-![Capa do Dashboard](caminho-para-sua-imagem-dashboard.png)
-*(Substitua "caminho-para-sua-imagem..." pelo nome do arquivo da imagem que você salvou no repositório, ex: overview.png)*
+![Capa do Dashboard](dashboard-capa.png)
 
 ---
 
